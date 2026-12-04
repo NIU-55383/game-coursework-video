@@ -1,6 +1,6 @@
 # Bridge video website
 
-The public page contains only the video player. The video is the full article explanation, 9 minutes 47.292 seconds, with English narration, embedded English subtitles, and a contextual variable glossary.
+The public page contains only the video player. Version v11 explains *Trump Management in Double-Dummy Bridge: Trump Guarantees and the Cost of Drawing First*, by Te Niu and Jiahuizi Peng, in 8 minutes 50 seconds. It has English narration, embedded English subtitles, a contextual variable glossary, and an animated illustration of the draw-first restriction.
 
 No framework, JavaScript, backend, API key, login or dependency installation is needed for viewers.
 
@@ -14,6 +14,8 @@ No framework, JavaScript, backend, API key, login or dependency installation is 
 
 Subtitles are already visible in the video itself, so a second caption layer is deliberately not enabled.
 
+The video source, download link and poster use `?v=v11` so viewers receive the updated media rather than a cached earlier version.
+
 ## Preview locally
 
 Open `dist/index.html` in a browser, or run the following command from this folder:
@@ -26,17 +28,15 @@ Then open `http://localhost:8000`. The web page itself does not require Python; 
 
 ## Deploy on Render
 
-Put this folder's contents in a Git repository. In the Render dashboard choose **New → Static Site**, connect that repository, and use:
+The existing public page is <https://game-coursework-video.onrender.com/>. It uses the existing repository <https://github.com/NIU-55383/game-coursework-video> and these static-site settings:
 
-- Root directory: leave blank when this folder is the repository root. If the repository contains both coursework folders, set the root directory to `website`.
+- Root directory: blank.
 - Build command: `true`.
 - Publish directory: `dist`.
 
-Alternatively, create a Render Blueprint from `render.yaml` at the repository root. If deploying a repository containing both folders, use the dashboard settings above or put the Blueprint in that repository's root with `rootDir: website`.
+Publish an update by pushing the verified website files to the existing repository's `main` branch, then confirm that the existing Render service deploys that commit. Keep the current service and its configuration.
 
 Official setup references: [Static Sites](https://render.com/docs/static-sites), [Blueprint YAML Reference](https://render.com/docs/blueprint-spec).
-
-This folder is prepared for deployment. No Render service or Git repository is created by merely opening the login page.
 
 ## Coursework role
 
