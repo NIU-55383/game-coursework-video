@@ -2,7 +2,7 @@
 
 [Watch the video](https://game-coursework-video.onrender.com/)
 
-9:55 · English narration and subtitles.
+9:48 · English narration and subtitles.
 
 ## Local preview
 
