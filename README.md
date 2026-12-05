@@ -1,6 +1,6 @@
 # Bridge video website
 
-The public page contains only the video player. Version v14 explains *Trump Management in Double-Dummy Bridge: Trump Guarantees and the Cost of Drawing First*, by Te Niu and Jiahuizi Peng, in 9 minutes 55 seconds. It has English narration, embedded English subtitles, a contextual variable glossary, and an animated illustration of the draw-first restriction.
+The public page contains only the video player. Version v15 explains *Trump Management in Double-Dummy Bridge: Trump Guarantees and the Cost of Drawing First*, by Te Niu and Jiahuizi Peng, in 9 minutes 55 seconds. It has English narration, embedded English subtitles, a contextual variable glossary, and an animated illustration of the draw-first restriction.
 
 No framework, JavaScript, backend, API key, login or dependency installation is needed for viewers.
 
@@ -14,7 +14,7 @@ No framework, JavaScript, backend, API key, login or dependency installation is 
 
 Subtitles are already visible in the video itself, so a second caption layer is deliberately not enabled.
 
-The video source, download link and poster use `?v=v14` so viewers receive the updated media rather than a cached earlier version.
+The video source, download link and poster use `?v=v15` so viewers receive the updated media rather than a cached earlier version.
 
 ## Preview locally
 
